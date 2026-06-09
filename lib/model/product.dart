@@ -4,6 +4,7 @@ class Product {
   String category;
   dynamic price;
   dynamic discountPercentage;
+  dynamic rating;
   dynamic stock;
   String brand;
   String thumbnail;
@@ -15,6 +16,7 @@ class Product {
     required this.category,
     required this.price,
     required this.discountPercentage,
+    required this.rating,
     required this.stock,
     required this.brand,
     required this.thumbnail,
@@ -27,6 +29,7 @@ class Product {
     category: map["category"],
     price: map["price"],
     discountPercentage: map["discountPercentage"],
+    rating: map["rating"],
     stock: map["stock"],
     brand: map["brand"],
     thumbnail: map["thumbnail"],
@@ -39,6 +42,7 @@ class Product {
     "category": category,
     "price": price,
     "discountPercentage": discountPercentage,
+    "rating": rating,
     "stock": stock,
     "brand": brand,
     "thumbnail": thumbnail,
